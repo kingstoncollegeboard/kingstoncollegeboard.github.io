@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d15@kingston-college-board
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Muhlenberg deadline
+DESCRIPTION:Application deadline\, Jan 11\, 2027. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
