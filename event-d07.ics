@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d07@kingston-college-board
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:William Paterson University application and all materials\, Trustee Scholarship
+DESCRIPTION:His application AND all supporting materials must be received by Jan 1 for automatic Trustee Scholarship consideration\, $5\,000 to $9\,000 per year. Status: Application not recorded as submitted. Blocked on the Common App login.
+END:VEVENT
+END:VCALENDAR
