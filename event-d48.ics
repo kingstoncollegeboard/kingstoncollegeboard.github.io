@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d48@kingston-college-board
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:UAlbany decision expected by year end
+DESCRIPTION:A UAlbany decision was expected by year end. The outcome is unrecorded\, not decided either way. Status: Expected by Dec 31\, 2026. Outcome unrecorded.
+END:VEVENT
+END:VCALENDAR
