@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d43@kingston-college-board
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Wooster admission and scholarship decision by this date
+DESCRIPTION:Wooster's Expedited Winter Timeline promises an admission and scholarship decision by Feb 1\, 2027. Status: Decision expected by Feb 1\, 2027.
+END:VEVENT
+END:VCALENDAR
