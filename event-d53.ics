@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d53@kingston-college-board
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Senior yearbook ads deadline\, Thompson High School
+DESCRIPTION:Senior yearbook ads deadline at Thompson High School\, Feb 1\, 2027. Status: Deadline posted by the school on ParentSquare\, Nov 20\, 2026.
+END:VEVENT
+END:VCALENDAR
