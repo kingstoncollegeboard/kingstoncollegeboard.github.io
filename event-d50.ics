@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d50@kingston-college-board
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Shenandoah financial aid virtual session\, second date
+DESCRIPTION:Second Shenandoah financial aid virtual session\, Feb 24\, 2027. Status: Virtual session\, Feb 24\, 2027.
+END:VEVENT
+END:VCALENDAR
