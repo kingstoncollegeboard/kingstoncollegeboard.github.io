@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d45@kingston-college-board
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Northeastern Regular Decision decision by this date
+DESCRIPTION:Northeastern RD decisions land by Apr 1\, 2027. Status: Decision expected by Apr 1\, 2027.
+END:VEVENT
+END:VCALENDAR
