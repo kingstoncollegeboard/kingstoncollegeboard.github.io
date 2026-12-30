@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d34@kingston-college-board
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Jackie Robinson Foundation Scholarship deadline\, no extensions
+DESCRIPTION:Time: 5:00 PM Eastern. Up to $35\,000 over four years. Application\, one recommendation letter\, and the CSS Profile all due Jan 14 at 5:00 PM Eastern. No extensions. Status: Not started.
+END:VEVENT
+END:VCALENDAR
