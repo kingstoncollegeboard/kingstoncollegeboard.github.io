@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d05@kingston-college-board
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:High Point University free application week ends
+DESCRIPTION:Time: Ends at midnight. The free application week ends Dec 31\, 2026 at midnight. Status: Window closing. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
