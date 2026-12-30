@@ -1,0 +1,1 @@
+publisher write check, deleted immediately after verification
