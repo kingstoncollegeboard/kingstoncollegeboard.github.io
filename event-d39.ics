@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d39@kingston-college-board
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:DCTAG window expected to open\, Mayor's Scholars same window
+DESCRIPTION:DCTAG is expected to open Feb 1\, 2027. Up to $15\,000 per year at public colleges in any state. File the week it opens. Status: Window not open yet. Blocked on the FAFSA.
+END:VEVENT
+END:VCALENDAR
