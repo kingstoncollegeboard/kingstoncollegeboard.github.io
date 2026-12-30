@@ -1,7 +1,7 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Kingston 27'//Event//EN
-X-WR-CALNAME:Kingston 27'
+PRODID:-//Kingston '27//Event//EN
+X-WR-CALNAME:Kingston '27
 BEGIN:VEVENT
 UID:d51@kingston-college-board
 DTSTART;VALUE=DATE:20261218
