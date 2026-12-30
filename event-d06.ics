@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d06@kingston-college-board
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Northeastern University\, Early Decision II and Regular Decision
+DESCRIPTION:Early Decision II and Regular Decision are both due Jan 1. Fee waiver via the Northeastern Fee Waiver Mailing prompt. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
