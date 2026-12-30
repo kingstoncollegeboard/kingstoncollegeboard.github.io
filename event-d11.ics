@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d11@kingston-college-board
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Hofstra University application due\, reopened window
+DESCRIPTION:Reopened window\, due Jan 4. Fee waived through the Common App fee waiver option. Essay and one teacher recommendation required. Status: Blocked on the Common App login.
+END:VEVENT
+END:VCALENDAR
