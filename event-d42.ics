@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d42@kingston-college-board
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Northeastern early aid estimate due\, if the early aid form was filed
+DESCRIPTION:If the Northeastern early aid form was filed in the Dec 15 to 18 window\, its aid estimate is due by Jan 15\, 2027. Status: Conditional. Filing status of the early aid form is unconfirmed.
+END:VEVENT
+END:VCALENDAR
