@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d46@kingston-college-board
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:DC CAP decisions emailed
+DESCRIPTION:DC CAP University Partner Scholarship decisions are emailed Mar 29\, 2027. Status: Decisions emailed Mar 29\, 2027.
+END:VEVENT
+END:VCALENDAR
