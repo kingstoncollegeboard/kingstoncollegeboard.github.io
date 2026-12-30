@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d47@kingston-college-board
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:DC CAP offers must be accepted by this date
+DESCRIPTION:DC CAP offers must be accepted by Apr 13\, 2027. Status: Acceptance deadline\, Apr 13\, 2027.
+END:VEVENT
+END:VCALENDAR
