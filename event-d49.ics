@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d49@kingston-college-board
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Shenandoah financial aid virtual session
+DESCRIPTION:Time: 7:00 PM Eastern. Shenandoah financial aid virtual session\, Jan 6\, 2027 at 7:00 PM Eastern. A second date runs Feb 24. Status: Virtual session\, Jan 6\, 2027 at 7:00 PM Eastern.
+END:VEVENT
+END:VCALENDAR
