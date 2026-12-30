@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d12@kingston-college-board
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:College of Wooster Expedited Winter Timeline application due
+DESCRIPTION:Apply by Jan 5\, decision by Feb 1. Documents may follow within 10 days. No fee\, test optional\, automatic merit consideration up to $47\,000 per year. Status: Blocked on the Common App login.
+END:VEVENT
+END:VCALENDAR
