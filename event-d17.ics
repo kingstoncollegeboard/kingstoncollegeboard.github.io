@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d17@kingston-college-board
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:University of San Francisco Regular Decision
+DESCRIPTION:Regular Decision due Jan 15\, fee waived if he applies by then. Merit up to $37\,000 per year on record\, test optional. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
