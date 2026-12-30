@@ -332,6 +332,13 @@ SUMMARY:Horatio Alger Denny Sanford Arizona State University Scholarship deadlin
 DESCRIPTION:Time: 12:00 PM Eastern. $10\,000\, 25 scholarships. Deadline Feb 15\, 2027 at 12:00 PM Eastern. School locked to Arizona State University\, where he is already accepted. Status: Not started. Needs his facts.
 END:VEVENT
 BEGIN:VEVENT
+UID:d55@kingston-college-board
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:HSF Scholar Program (Hispanic Scholarship Fund) deadline
+DESCRIPTION:$500 to $5\,000 based on relative need. Deadline Feb 15\, 2027. Opens Jan 1\, 2027. Portable to an accredited public or nonprofit four year university. Status: Not started. Application opens Jan 1\, 2027. Blocked by the FAFSA gate.
+END:VEVENT
+BEGIN:VEVENT
 UID:d50@kingston-college-board
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
