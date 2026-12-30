@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d44@kingston-college-board
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Northeastern Early Decision II decision by this date
+DESCRIPTION:Northeastern ED II decisions land by Mar 1\, 2027. Status: Decision expected by Mar 1\, 2027.
+END:VEVENT
+END:VCALENDAR
