@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d14@kingston-college-board
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:George Washington University application deadline for DC students
+DESCRIPTION:Application deadline Jan 5 for DC students\, per GW's email in the family inbox. GW is a private DC college. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
