@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d30@kingston-college-board
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Taco Bell Live Mas Scholarship deadline
+DESCRIPTION:Time: 5:00 PM Pacific. $5\,000 to $25\,000. Deadline Jan 5\, 2027 at 5:00 PM Pacific. One two minute video or a short essay about his passion. Status: Not started.
+END:VEVENT
+END:VCALENDAR
