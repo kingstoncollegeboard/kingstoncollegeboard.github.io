@@ -1,6 +1,7 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Kingston College Board//Timeline//EN
+PRODID:-//Kingston 27'//Timeline//EN
+X-WR-CALNAME:Kingston 27'
 BEGIN:VEVENT
 UID:d51@kingston-college-board
 DTSTART;VALUE=DATE:20261218
@@ -163,6 +164,13 @@ SUMMARY:TMCF Enterprise Access HBCU Scholarship deadline
 DESCRIPTION:Time: 11:59 PM Eastern. Up to $15\,000. Deadline Jan 8\, 2027 at 11:59 PM Eastern. School locked to TMCF member HBCUs. Virginia State and Lincoln are both member schools. Status: Not started. Blocked by the FAFSA gate. Needs his GPA.
 END:VEVENT
 BEGIN:VEVENT
+UID:d52@kingston-college-board
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:AP Mock Exam\, Thompson High School
+DESCRIPTION:AP Mock Exam at Thompson High School\, Saturday Jan 9\, 2027. The school's first AP mock exam\; teacher feedback to follow ahead of the May AP exams. Status: First AP mock exam. Families asked to encourage attendance. Teacher feedback to follow.
+END:VEVENT
+BEGIN:VEVENT
 UID:d15@kingston-college-board
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -308,6 +316,13 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Wooster admission and scholarship decision by this date
 DESCRIPTION:Wooster's Expedited Winter Timeline promises an admission and scholarship decision by Feb 1\, 2027. Status: Decision expected by Feb 1\, 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:d53@kingston-college-board
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Senior yearbook ads deadline\, Thompson High School
+DESCRIPTION:Senior yearbook ads deadline at Thompson High School\, Feb 1\, 2027. Status: Deadline posted by the school on ParentSquare\, Nov 20\, 2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:d40@kingston-college-board
