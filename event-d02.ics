@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d02@kingston-college-board
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:U.S. Naval Academy preliminary application\, final window
+DESCRIPTION:The preliminary application final window closes Dec 31\, 2026. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
