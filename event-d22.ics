@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d22@kingston-college-board
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Clark deadline
+DESCRIPTION:Application deadline\, Jan 15\, 2027\, per the scholarship packet. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
