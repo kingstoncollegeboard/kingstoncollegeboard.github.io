@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Profile | Kingston College Board</title><link rel="canonical" href="https://kingstoncollegeboard.github.io/"><meta property="og:title" content="Kingston College Board"><meta property="og:url" content="https://kingstoncollegeboard.github.io/"><meta property="og:type" content="website"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#07070b"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script><script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"6c16a03f-196d-445f-9de3-cf548b5cb48d",serviceWorkerPath:"OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/"}});});</script><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#07070b;--card:#101016;--ink:#f5f5f7;--mut:#9a9aad;--line:#23232e;--green:#8ee63a;--pink:#ff2e88;--org:#ff9e00;--teal:#2ec4b6;--pur:#7b2ff7}
+body{margin:0;background:#000;color:var(--ink);font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16.5px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.app{max-width:430px;margin:0 auto;background:var(--bg);min-height:100vh;position:relative;padding-bottom:104px}
+a{color:var(--teal)}
+.sunset{height:8px;background:linear-gradient(90deg,var(--teal),var(--org) 38%,var(--pink) 68%,var(--pur))}
+.topstrip{padding:16px 18px 0}
+.brandrow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.brand{font-family:"Archivo Black",sans-serif;font-size:16px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);text-decoration:none;line-height:1.15}
+.brand span{color:var(--org)}
+.gn{display:inline-flex;align-items:center;min-height:38px;background:var(--ink);color:#000;font-weight:800;font-size:13.5px;padding:8px 13px;text-decoration:none;white-space:nowrap}
+.updated{font-family:"Space Mono",monospace;font-size:11px;color:var(--mut);margin-top:10px;letter-spacing:.04em}
+.hud{padding:18px 18px 0;display:flex;justify-content:space-between;align-items:flex-start}
+.hud .who .nm{font-family:"Archivo Black",sans-serif;font-size:19px;letter-spacing:.01em;text-transform:uppercase;line-height:1.1}
+.hud .who .sub{font-family:"Space Mono",monospace;font-size:10.5px;color:var(--mut);margin-top:4px;letter-spacing:.06em}
+.stars{text-align:right}
+.stars .row{font-size:16px;letter-spacing:2px;color:var(--org);line-height:1.2}
+.stars .cap{font-family:"Space Mono",monospace;font-size:9.5px;color:var(--mut);margin-top:3px;letter-spacing:.08em}
+.homemeta{display:flex;justify-content:space-between;align-items:center;padding:10px 18px 0;font-family:"Space Mono",monospace;font-size:11px;color:var(--mut)}
+.homemeta a{color:var(--ink);font-weight:700}
+.money{padding:20px 18px 4px}
+.money .lab{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+.money .amt{font-family:"Archivo Black",sans-serif;font-size:74px;line-height:1;margin-top:6px;letter-spacing:.005em;white-space:nowrap}
+.money .amt .dol{color:var(--green)}
+.money .sub2{font-size:14.5px;color:var(--mut);margin-top:8px}
+.money .sub2 b{color:var(--ink)}
+.sec{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:26px 18px 10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.sec span{color:var(--pink);letter-spacing:.05em;text-align:right}
+h2.pagetitle{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:30px;line-height:1.05;text-transform:uppercase;margin:20px 18px 6px}
+p.intro{color:var(--mut);margin:0 18px 14px;font-size:15px}
+.mission{margin:0 18px;background:#000;border:1.5px solid var(--line);border-left:5px solid var(--org);padding:17px}
+.mission .obj{font-family:"Space Mono",monospace;font-size:10.5px;color:var(--org);letter-spacing:.12em;text-transform:uppercase}
+.mission h2,.mission h3{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:25px;line-height:1.12;margin-top:8px;text-transform:uppercase}
+.mission .rw{font-size:14px;color:var(--mut);margin-top:8px;line-height:1.5}
+.mission .rw b{color:var(--green)}
+.mission .btn{display:block;width:100%;margin-top:15px;background:var(--ink);color:#000;text-align:center;font-weight:800;font-size:16px;padding:15px;border:none;cursor:pointer;letter-spacing:.01em;font-family:inherit}
+.mission .next{font-size:13px;color:var(--mut);margin-top:12px}
+.mission .next b{color:var(--ink)}
+.passed{margin:14px 18px 0;background:linear-gradient(90deg,rgba(255,158,0,.16),rgba(255,46,136,.14));border:1.5px solid var(--line);padding:13px 15px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.passed .l .k{font-family:"Archivo Black",sans-serif;font-size:15px;letter-spacing:.06em;color:var(--org)}
+.passed .l .s{font-size:13px;color:var(--mut);margin-top:2px}
+.passed .r{font-family:"Archivo Black",sans-serif;font-size:19px;text-align:right;text-transform:uppercase}
+.radarwrap{margin:0 18px;display:flex;gap:16px;align-items:center;background:var(--card);border:1.5px solid var(--line);padding:15px}
+.radar{flex:none}
+.legend{flex:1;min-width:0}
+.legend .li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.legend .li:last-child{border-bottom:none}
+.legend .d{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;white-space:nowrap}
+.legend .d small{display:block;font-weight:400;font-size:9.5px;color:var(--mut);letter-spacing:.05em}
+.legend .n{font-size:13.5px;color:var(--mut);text-align:right}
+.legend .hot{color:var(--pink);font-weight:700}
+.clips{display:flex;gap:10px;overflow-x:auto;padding:2px 18px 6px;scrollbar-width:none}
+.clips::-webkit-scrollbar{display:none}
+.clip{flex:0 0 240px;min-height:138px;border-radius:10px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;border:none;cursor:pointer;color:#fff;font-family:inherit}
+.clip.full{flex:none;width:auto;margin:0 18px 12px;min-height:172px;cursor:pointer}
+.c1{background:linear-gradient(150deg,#123a8f,#050b24)}
+.c2{background:linear-gradient(150deg,#3d0a4e,#12041f)}
+.c3{background:linear-gradient(150deg,#7a2b0e,#1c0a02)}
+.clip .pl{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);display:flex;align-items:center;justify-content:center;font-size:12px}
+.clip h3{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:19px;line-height:1.12;margin-top:10px}
+.clip .src{font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#d7d7e4;margin-top:8px}
+.clip .why{font-size:11.5px;color:#d7d7e4;border-top:1px solid rgba(255,255,255,.3);padding-top:8px;margin-top:10px;line-height:1.4}
+.clip .note{font-size:13px;color:#e8e8f2;line-height:1.5;margin-top:8px}
+.launch{display:inline-block;font-family:"Space Mono",monospace;font-size:9.5px;font-weight:700;letter-spacing:.1em;background:var(--org);color:#000;padding:3px 8px;border-radius:99px;text-transform:uppercase}
+.card{background:var(--card);border:1.5px solid var(--line);padding:15px 17px;margin:0 18px 12px}
+.card[data-href]{cursor:pointer}
+.card h3{margin:0 0 6px;font-size:17px;font-weight:700}
+.card.flat{margin:0 0 12px}
+.meta{color:var(--mut);font-size:13.5px}
+.dayct{font-weight:800;color:var(--org)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chip{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;padding:3px 9px;border:1.5px solid var(--teal);color:var(--teal)}
+.chip.gate{border-color:var(--pink);color:var(--pink)}
+.chip.kind{border-color:var(--line);color:var(--mut)}
+.newpill{display:inline-block;background:var(--org);color:#000;font-size:11px;font-weight:800;letter-spacing:.8px;padding:2px 8px;border-radius:999px;vertical-align:2px;margin-left:8px}
+.dtlink{display:inline-block;margin-top:9px;font-size:15px;font-weight:700;text-decoration:none;color:var(--pink);padding:6px 2px;min-height:36px}
+h3.grp{margin:22px 18px 10px;font-family:"Space Mono",monospace;font-size:11.5px;color:var(--mut);letter-spacing:.12em;text-transform:uppercase}
+.wrow{display:flex;gap:12px;align-items:flex-start}
+.wrow .when{flex:none;width:110px;font-family:"Space Mono",monospace;font-weight:700;font-size:12.5px;color:var(--org)}
+.wrow .bd{min-width:0;flex:1}
+.tlrow{display:flex;gap:13px}
+.datebox{flex:none;width:64px;text-align:center;background:#000;border:1.5px solid var(--teal);padding:8px 2px;height:fit-content}
+.datebox .dow{font-family:"Space Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.8px;color:var(--teal);text-transform:uppercase}
+.datebox .dnum{font-family:"Archivo Black",sans-serif;font-size:21px;line-height:1.15}
+table.standings{width:calc(100% - 36px);margin:0 18px 12px;border-collapse:collapse;background:var(--card);border:1.5px solid var(--line);font-size:14.5px}
+table.standings td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:baseline}
+table.standings tr:last-child td{border-bottom:none}
+table.standings tr[data-href]{cursor:pointer}
+table.standings td.rk{font-family:"Space Mono",monospace;font-size:12px;color:var(--mut);width:32px}
+table.standings td.sn{font-weight:700;font-size:15.5px}
+table.standings td.aw{font-family:"Space Mono",monospace;font-size:12.5px;text-align:right;font-weight:700;color:var(--green);white-space:nowrap}
+table.standings td.st{font-family:"Space Mono",monospace;font-size:10px;text-align:right;color:var(--org);text-transform:uppercase;letter-spacing:.05em;width:92px}
+.caveat{display:block;margin-top:5px;font-size:12.5px;color:var(--pink);font-weight:600}
+.netempty{color:var(--mut);font-style:italic}
+.kv{display:grid;grid-template-columns:130px minmax(0,1fr);gap:7px 14px;margin:10px 0}
+.kv dt{color:var(--mut);font-weight:600;font-size:14px}
+.kv dd{margin:0;font-size:15px}
+.tag{display:inline-block;font-family:"Space Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;padding:3px 9px;border:1.5px solid var(--teal);color:var(--teal);margin-bottom:8px}
+.tag.fam{border-color:var(--org);color:var(--org)}
+.qfam{border-style:dashed;border-color:var(--org)}
+.searchbar{width:calc(100% - 36px);margin:0 18px 12px;font-size:16px;padding:13px 17px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-family:inherit}
+.setupcard{border:1.5px dashed var(--org);margin:0 18px 12px;padding:15px 17px;background:var(--card)}
+.door{display:flex;justify-content:space-between;align-items:baseline;gap:10px;background:var(--card);border:1.5px solid var(--line);padding:14px 17px;margin:0 18px 10px;text-decoration:none;color:var(--ink)}
+.door .nm{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:16px;text-transform:uppercase}
+.door .ct{font-family:"Space Mono",monospace;font-size:11.5px;color:var(--mut);text-align:right}
+.door .ct b{color:var(--org)}
+.drec{display:none}
+.drec.on{display:block}
+.notifybtn{background:var(--teal);color:#000;border:none;padding:14px 18px;font-size:16px;font-weight:800;min-height:48px;cursor:pointer;font-family:inherit}
+footer.foot{color:var(--mut);font-size:12.5px;padding:18px;font-family:"Space Mono",monospace}
+.tabbar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:430px;z-index:50;background:#0a0a10;border-top:1.5px solid var(--line);display:flex;padding:9px 6px calc(13px + env(safe-area-inset-bottom))}
+.tabbar a{flex:1;text-align:center;font-size:10.5px;color:var(--mut);font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;position:relative;font-family:"Space Grotesk",sans-serif}
+.tabbar a .ic{font-size:19px;display:block;line-height:1.3}
+.tabbar a.act{color:var(--org)}
+.tabbar a .bdg{position:absolute;top:-2px;right:calc(50% - 20px);background:var(--pink);color:#fff;font-size:10px;font-weight:800;min-width:18px;height:18px;border-radius:999px;display:none;align-items:center;justify-content:center;padding:0 5px}
+@keyframes pulse{0%{opacity:1}50%{opacity:.25}100%{opacity:1}}
+.blink{animation:pulse 1.2s infinite}
+@media (prefers-reduced-motion: reduce){.blink{animation:none}}
+</style></head><body><div class="app"><div class="topstrip"><div class="brandrow"><a class="brand" href="index.html">Kingston <span>College Board</span></a><a class="gn" href="notifications.html">Get Notifications</a></div><div class="updated">Last updated Dec 29, 2026</div></div><div class="sunset" style="margin-top:14px"></div><h2 class="pagetitle">Profile</h2><p class="intro">The player card and the full record: standings, gates, documents, and questions.</p><div class="card"><h3>Kingston, the facts on record</h3><dl class="kv"><dt>Student</dt><dd>Kingston Aparicio, Class of 2027</dd><dt>Residency</dt><dd>DC resident, DC public school student (DCPS)</dd><dt>Date of birth</dt><dd>Feb 4, 2009</dd><dt>Family</dt><dd>Mother: Paris. Father: Jonathan Aparicio.</dd><dt>GPA</dt><dd>Not verified</dd><dt>Intended major</dt><dd>Not verified</dd><dt>Test scores</dt><dd>Not recorded</dd><dt>2027-28 FAFSA</dt><dd>Unresolved. The contributor section was completed Oct 26, 2026. A university email dated Dec 25, 2026 says the FAFSA is not yet filed.</dd></dl></div><div class="sec" style="margin-top:6px">Standings <span>Every yes so far</span></div><table class="standings"><tbody><tr data-href="detail.html#school-s01"><td class="rk">01</td><td class="sn">Georgia State University<div class="meta" style="margin-top:3px">Accepted, Nov 6, 2026</div><div class="meta" style="margin-top:5px">A Georgia State admission email arrived in the family inbox on Dec 29, 2026.</div></td><td class="aw">Award amount not recorded</td><td class="st">Accepted Nov 6, 2026</td></tr><tr data-href="detail.html#school-s02"><td class="rk">02</td><td class="sn">Randolph College<div class="meta" style="margin-top:3px">Accepted (per Paris, Nov 11, 2026)</div><div class="meta" style="margin-top:5px">A Scholarship Day on Nov 21 could raise the award by $3,000. Outcome not recorded.</div></td><td class="aw">$21,000<span class="caveat">Per year or total not specified in the record</span></td><td class="st">Accepted</td></tr><tr data-href="detail.html#school-s03"><td class="rk">03</td><td class="sn">Waynesburg University<div class="meta" style="margin-top:3px">Accepted (per Paris, Nov 11, 2026)</div></td><td class="aw">$16,000<span class="caveat">Per year or total not specified in the record</span></td><td class="st">Accepted</td></tr><tr data-href="detail.html#school-s04"><td class="rk">04</td><td class="sn">Old Dominion University<div class="meta" style="margin-top:3px">Accepted (per Paris, Nov 11, 2026)</div></td><td class="aw">$8,000<span class="caveat">Per year or total not specified in the record</span></td><td class="st">Accepted</td></tr><tr data-href="detail.html#school-s05"><td class="rk">05</td><td class="sn">Arizona State University<div class="meta" style="margin-top:3px">Accepted (per Paris, Nov 11, 2026)</div></td><td class="aw">$7,500<span class="caveat">Per year or total not specified in the record</span></td><td class="st">Accepted</td></tr><tr data-href="detail.html#school-s06"><td class="rk">06</td><td class="sn">Virginia State University<div class="meta" style="margin-top:3px">Accepted (per Paris, Nov 11, 2026)</div></td><td class="aw">No award amount recorded</td><td class="st">Accepted</td></tr><tr data-href="detail.html#school-s07"><td class="rk">07</td><td class="sn">Lincoln University<div class="meta" style="margin-top:3px">Accepted (per Paris, Nov 11, 2026)</div></td><td class="aw">No award amount recorded</td><td class="st">Accepted</td></tr><tr data-href="detail.html#school-s08"><td class="rk">08</td><td class="sn">University of Louisville<div class="meta" style="margin-top:3px">Accepted (per Paris, Nov 11, 2026)</div><div class="meta" style="margin-top:5px">A Louisville aid email dated Dec 25, 2026 is the source of the record&#x27;s FAFSA contradiction: it says the FAFSA is not yet filed.</div></td><td class="aw">No award amount recorded</td><td class="st">Accepted</td></tr><tr data-href="detail.html#school-s09"><td class="rk">09</td><td class="sn">Radford University<div class="meta" style="margin-top:3px">Accepted. Aid packaged Dec 20, 2026</div><div class="meta" style="margin-top:5px">Reading the actual Radford aid letter into the record is an open task.</div></td><td class="aw">Aid packaged Dec 20, 2026. Numbers not recorded</td><td class="st">Accepted</td></tr></tbody></table><a class="dtlink" style="margin-left:18px" href="schools.html">Full standings and money ›</a><div class="sec">The Gates <span>What blocks the money</span></div><div class="card" data-href="detail.html#gate-login"><h3>The Common App login</h3><div class="meta">Owner: Kingston · Status: Outstanding</div><p style="margin:6px 0 0">Kingston&#x27;s Common App login was requested on Dec 26, 2026 and is still outstanding.</p><a class="dtlink" href="detail.html#gate-login">Full details ›</a></div><div class="card" data-href="detail.html#gate-fafsa"><h3>The FAFSA filing</h3><div class="meta">Owner: Jonathan and Kingston · Status: Unresolved in the record</div><p style="margin:6px 0 0">The record contradicts itself. Jonathan completed his contributor section on Oct 26, 2026.</p><a class="dtlink" href="detail.html#gate-fafsa">Full details ›</a></div><div class="card" data-href="detail.html#gate-gpa"><h3>Kingston&#x27;s GPA</h3><div class="meta">Owner: Kingston · Status: Reported Dec 29, transcript not yet read</div><p style="margin:6px 0 0">Jonathan reported on Dec 29, 2026: about a 3.3 average across all years, and about a 3.2 this term, currently on the honor roll.</p><a class="dtlink" href="detail.html#gate-gpa">Full details ›</a></div><div class="card" data-href="detail.html#gate-major"><h3>Kingston&#x27;s intended major</h3><div class="meta">Owner: Kingston · Status: Undecided: engineering or business</div><p style="margin:6px 0 0">Reported Dec 29, 2026: Kingston is torn between engineering and business, and is mildly interested in coding.</p><a class="dtlink" href="detail.html#gate-major">Full details ›</a></div><div class="sec">The Record <span>Everything else</span></div><a class="door" href="applications.html"><span class="nm">Applications</span><span class="ct"><b>35</b> on record<br>the pipeline, school by school ›</span></a><a class="door" href="scholarships.html"><span class="nm">Scholarships</span><span class="ct"><b>12</b> on record<br>every grant in the packet ›</span></a><a class="door" href="documents.html"><span class="nm">Documents</span><span class="ct"><b>8</b> on record<br>the vault index ›</span></a><a class="door" href="questions.html"><span class="nm">Questions</span><span class="ct"><b>10</b> on record<br>record and family streams ›</span></a><a class="door" href="activity.html"><span class="nm">Activity</span><span class="ct"><b>16</b> on record<br>the record, as it happened ›</span></a><a class="door" href="search.html"><span class="nm">Search</span><span class="ct">search everything on this board ›</span></a><a class="door" href="notifications.html"><span class="nm">Get Notifications</span><span class="ct">push setup and home screen steps ›</span></a><footer class="foot">Built from the record. Last updated Dec 29, 2026.</footer></div><nav class="tabbar" aria-label="Sections"><a href="index.html"><span class="ic">⌂</span>Home</a><a href="todos.html"><span class="ic">◎</span>Missions</a><a href="timeline.html"><span class="ic">◉</span>Radar</a><a href="feed.html"><span class="ic">▶</span>Clips</a><a href="profile.html" class="act"><span class="ic">★</span>Profile<span class="bdg" data-bdg="profile"></span></a></nav><script>(function(){var STAMPS={"scholarships": {"sc01": "2026-12-27", "sc02": "2026-12-27", "sc03": "2026-12-27", "sc04": "2026-12-28", "sc05": "2026-12-28", "sc06": "2026-12-27", "sc07": "2026-12-28", "sc08": "2026-12-27", "sc09": "2026-12-27", "sc10": "2026-12-28", "sc11": "2026-12-28", "sc12": "2026-12-27"}, "activity": {"act01": "2026-10-26", "act02": "2026-11-06", "act03": "2026-11-11", "act04": "2026-11-21", "act05": "2026-12-20", "act06": "2026-12-23", "act07": "2026-12-25", "act08": "2026-12-26", "act09": "2026-12-27", "act10": "2026-12-28", "act11": "2026-12-29", "act12": "2026-12-29", "act13": "2026-12-29", "act14": "2026-12-29", "act15": "2026-12-29", "act16": "2026-12-29"}};var CUR="";var seen=null;try{seen=JSON.parse(localStorage.getItem("kb-seen-v1")||"null")}catch(e){}if(!seen){seen={};for(var k in STAMPS){var mx="";for(var r in STAMPS[k]){if(STAMPS[k][r]>mx)mx=STAMPS[k][r]}seen[k]=mx}try{localStorage.setItem("kb-seen-v1",JSON.stringify(seen))}catch(e){}}var counts={};for(var k2 in STAMPS){var c=0;for(var r2 in STAMPS[k2]){if(STAMPS[k2][r2]>(seen[k2]||""))c++}counts[k2]=c}if(CUR&&STAMPS[CUR]){var mx2="";for(var r3 in STAMPS[CUR]){if(STAMPS[CUR][r3]>mx2)mx2=STAMPS[CUR][r3]}seen[CUR]=mx2;try{localStorage.setItem("kb-seen-v1",JSON.stringify(seen))}catch(e){} counts[CUR]=0}counts["profile"]=(counts["scholarships"]||0)+(counts["activity"]||0);document.querySelectorAll("[data-bdg]").forEach(function(el){var n=counts[el.getAttribute("data-bdg")]||0;if(n>0){el.textContent=n;el.style.display="inline-flex"}});document.querySelectorAll("[data-href]").forEach(function(el){el.addEventListener("click",function(ev){if(ev.target.closest("a,button"))return;window.location.href=el.getAttribute("data-href")})});var nb=document.getElementById("kb-notify");if(nb){nb.addEventListener("click",function(){window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.push(async function(OneSignal){try{await OneSignal.Notifications.requestPermission()}catch(e){}})});}var mb=document.getElementById("kb-mission-btn");if(mb){var sent=false;try{sent=localStorage.getItem("kb-mission-sent")==="1"}catch(e){}function syncMb(){mb.textContent=sent?"MARKED SENT. TAP TO UNDO":"MARK AS SENT";var n=document.getElementById("kb-mission-note");if(n){n.innerHTML=sent?"Marked sent on this device. The board record itself does not change.":"Unlocks 3 schools"}}syncMb();mb.addEventListener("click",function(){sent=!sent;try{localStorage.setItem("kb-mission-sent",sent?"1":"0")}catch(e){} syncMb();});}})();</script></body></html>
