@@ -373,4 +373,11 @@ DTEND;VALUE=DATE:20270414
 SUMMARY:DC CAP offers must be accepted by this date
 DESCRIPTION:DC CAP offers must be accepted by Apr 13\, 2027. Status: Acceptance deadline\, Apr 13\, 2027.
 END:VEVENT
+BEGIN:VEVENT
+UID:d54@kingston-college-board
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Last day of school for seniors
+DESCRIPTION:Last day of school for seniors: Friday\, June 4\, 2027\, per the DCPS SY 2026-27 calendar (Nov 20\, 2026 version). The general last day for other students is Thu\, Jun 17\, 2027. Status: DCPS calendar: seniors finish Fri\, Jun 4\, 2027\, ahead of the general last day Jun 17.
+END:VEVENT
 END:VCALENDAR
