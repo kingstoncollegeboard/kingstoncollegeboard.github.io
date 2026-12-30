@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d20@kingston-college-board
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Clarkson deadline\, scholarship consideration
+DESCRIPTION:Apply by Jan 15 for scholarship consideration. Free\, per Clarkson's Dec 23\, 2026 email. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
