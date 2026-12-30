@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d33@kingston-college-board
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:TMCF Enterprise Access HBCU Scholarship deadline
+DESCRIPTION:Time: 11:59 PM Eastern. Up to $15\,000. Deadline Jan 8\, 2027 at 11:59 PM Eastern. School locked to TMCF member HBCUs. Virginia State and Lincoln are both member schools. Status: Not started. Blocked by the FAFSA gate. Needs his GPA.
+END:VEVENT
+END:VCALENDAR
