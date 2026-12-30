@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d32@kingston-college-board
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Amazon Future Engineer teacher recommendation due
+DESCRIPTION:The teacher recommendation for Amazon Future Engineer is due Jan 8\, 2027\, three days after the application. Status: Part of the Amazon application\, which is not started.
+END:VEVENT
+END:VCALENDAR
