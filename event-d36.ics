@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d36@kingston-college-board
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Jackie Robinson CSS Profile extension date
+DESCRIPTION:The CSS Profile only was extended to Jan 29\, 2027\, after a College Board outage. Everything else for Jackie Robinson stays due Jan 14. Status: Extension for the CSS Profile only.
+END:VEVENT
+END:VCALENDAR
