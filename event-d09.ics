@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d09@kingston-college-board
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:RIT Early Decision II
+DESCRIPTION:Early Decision II due Jan 1. Fee waived in Common App by selecting Brick City App. Decision by Jan 15. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
