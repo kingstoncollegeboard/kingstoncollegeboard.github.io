@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston '27//Event//EN
+X-WR-CALNAME:Kingston '27
+BEGIN:VEVENT
+UID:d55@kingston-college-board
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:HSF Scholar Program (Hispanic Scholarship Fund) deadline
+DESCRIPTION:$500 to $5\,000 based on relative need. Deadline Feb 15\, 2027. Opens Jan 1\, 2027. Portable to an accredited public or nonprofit four year university. Status: Not started. Application opens Jan 1\, 2027. Blocked by the FAFSA gate.
+END:VEVENT
+END:VCALENDAR
