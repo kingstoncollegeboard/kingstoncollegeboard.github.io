@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d51@kingston-college-board
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:December 15 to 18 deadline cluster\, passed
+DESCRIPTION:Quinnipiac's original date\, Curry\, Allegheny\, Pace\, Hood\, and the Northeastern early aid review. The cluster passed with filing status unconfirmed for each. Status: Passed. Filing status unconfirmed for each.
+END:VEVENT
+END:VCALENDAR
