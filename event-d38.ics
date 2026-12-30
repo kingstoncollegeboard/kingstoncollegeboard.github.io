@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d38@kingston-college-board
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:DC CAP University Partner Scholarship window closes
+DESCRIPTION:Time: 11:59 PM. The DC CAP window closes Mar 1\, 2027 at 11:59 PM. Decisions are emailed Mar 29\, 2027. Status: Window closes Mar 1. Application not started.
+END:VEVENT
+END:VCALENDAR
