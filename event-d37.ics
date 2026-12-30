@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d37@kingston-college-board
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:DC CAP University Partner Scholarship window opens
+DESCRIPTION:The window runs Jan 4 to Mar 1\, 2027. $5\,000 to $7\,500 a year\, renewable up to five years\, plus partner college money. Status: Window opens Jan 4. Application not started.
+END:VEVENT
+END:VCALENDAR
