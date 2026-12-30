@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d13@kingston-college-board
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Stevens\, ED II and Regular
+DESCRIPTION:ED II and Regular due Jan 5. Status: Deadline ahead. No filing status in the record.
+END:VEVENT
+END:VCALENDAR
