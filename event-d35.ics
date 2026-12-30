@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d35@kingston-college-board
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fidelity Scholars Program deadline (UNCF)
+DESCRIPTION:Time: 11:59 PM Eastern. Last dollar funding for up to four years. Deadline Jan 28\, 2027 at 11:59 PM Eastern. Pays only at a DC college. The GW application\, due Jan 5\, is the live pairing. Status: Not started. Blocked by the FAFSA gate. Needs his GPA.
+END:VEVENT
+END:VCALENDAR
