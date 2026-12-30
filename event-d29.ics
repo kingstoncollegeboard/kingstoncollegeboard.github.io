@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston 27'//Event//EN
+X-WR-CALNAME:Kingston 27'
+BEGIN:VEVENT
+UID:d29@kingston-college-board
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Amazon Future Engineer Scholarship deadline
+DESCRIPTION:Time: 3:00 PM Central. Up to $40\,000. Deadline Jan 5\, 2027 at 3:00 PM Central. Requires a computer science or engineering degree plan. Status: Not started. Blocked on the intended major gate.
+END:VEVENT
+END:VCALENDAR
