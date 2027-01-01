@@ -31,13 +31,6 @@ SUMMARY:U.S. Air Force Academy application deadline
 DESCRIPTION:Application deadline\, Dec 31\, 2026. Status: Deadline ahead. No filing status in the record.
 END:VEVENT
 BEGIN:VEVENT
-UID:d04@kingston-college-board
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Culinary Institute of America application deadline
-DESCRIPTION:Application deadline\, Dec 31\, 2026. Status: Deadline ahead. No filing status in the record.
-END:VEVENT
-BEGIN:VEVENT
 UID:d05@kingston-college-board
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -50,6 +43,13 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:UAlbany decision expected by year end
 DESCRIPTION:A UAlbany decision was expected by year end. The outcome is unrecorded\, not decided either way. Status: Expected by Dec 31\, 2026. Outcome unrecorded.
+END:VEVENT
+BEGIN:VEVENT
+UID:d04@kingston-college-board
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Culinary Institute of America application deadline
+DESCRIPTION:Time: Extended to midnight tonight. Application deadline extended to midnight Jan 1\, 2027\, per CIA's Jan 1\, 2027 email. Fee waived with code SENIORS27\, automatic scholarship consideration\, possible $1\,000 Early Application Grant. Status: Deadline extended by the school in its Jan 1\, 2027 email. No filing status in the record.
 END:VEVENT
 BEGIN:VEVENT
 UID:d06@kingston-college-board
@@ -178,6 +178,13 @@ SUMMARY:Muhlenberg deadline
 DESCRIPTION:Application deadline\, Jan 11\, 2027. Status: Deadline ahead. No filing status in the record.
 END:VEVENT
 BEGIN:VEVENT
+UID:d56@kingston-college-board
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:JFK Profile in Courage Essay Contest deadline
+DESCRIPTION:Time: 11:59 PM Eastern. $10\,000 first place\, $3\,000 second\, $1\,000 each for three finalists. Deadline Jan 11\, 2027 at 11:59 PM Eastern. One 700 to 1\,000 word essay\, at least five sources\, nominating teacher required. AI assisted essays are disqualified. Status: Not started.
+END:VEVENT
+BEGIN:VEVENT
 UID:d34@kingston-college-board
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -290,6 +297,13 @@ SUMMARY:Northeastern early aid estimate due\, if the early aid form was filed
 DESCRIPTION:If the Northeastern early aid form was filed in the Dec 15 to 18 window\, its aid estimate is due by Jan 15\, 2027. Status: Conditional. Filing status of the early aid form is unconfirmed.
 END:VEVENT
 BEGIN:VEVENT
+UID:d57@kingston-college-board
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:APIA Scholarship deadline
+DESCRIPTION:Time: 11:59 PM Eastern. $2\,500 to $20\,000. Deadline Jan 15\, 2027 at 11:59 PM Eastern. Open to students of all backgrounds per the sponsor\; gates are high financial need and citizenship status\, both unconfirmed in the record. Status: Not started.
+END:VEVENT
+BEGIN:VEVENT
 UID:d35@kingston-college-board
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
@@ -336,7 +350,7 @@ UID:d55@kingston-college-board
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:HSF Scholar Program (Hispanic Scholarship Fund) deadline
-DESCRIPTION:$500 to $5\,000 based on relative need. Deadline Feb 15\, 2027. Opens Jan 1\, 2027. Portable to an accredited public or nonprofit four year university. Status: Not started. Application opens Jan 1\, 2027. Blocked by the FAFSA gate.
+DESCRIPTION:$500 to $5\,000 based on relative need. Deadline Feb 15\, 2027. Opens Jan 1\, 2027. Portable to an accredited public or nonprofit four year university. Status: Not started. Application opened Jan 1\, 2027. Blocked by the FAFSA gate.
 END:VEVENT
 BEGIN:VEVENT
 UID:d50@kingston-college-board
@@ -358,6 +372,13 @@ DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Northeastern Early Decision II decision by this date
 DESCRIPTION:Northeastern ED II decisions land by Mar 1\, 2027. Status: Decision expected by Mar 1\, 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:d58@kingston-college-board
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Create-A-Greeting-Card Scholarship deadline
+DESCRIPTION:Time: 11:59:59 PM Eastern. One $10\,000 prize. Deadline Mar 8\, 2027 at 11:59:59 PM Eastern. One original piece of art or a photograph for a greeting card front. AI generated art is prohibited. Fits his National Art Honor Society membership. Status: Not started.
 END:VEVENT
 BEGIN:VEVENT
 UID:d46@kingston-college-board
