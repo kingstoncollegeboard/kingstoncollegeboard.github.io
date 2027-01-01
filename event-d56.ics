@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston '27//Event//EN
+X-WR-CALNAME:Kingston '27
+BEGIN:VEVENT
+UID:d56@kingston-college-board
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:JFK Profile in Courage Essay Contest deadline
+DESCRIPTION:Time: 11:59 PM Eastern. $10\,000 first place\, $3\,000 second\, $1\,000 each for three finalists. Deadline Jan 11\, 2027 at 11:59 PM Eastern. One 700 to 1\,000 word essay\, at least five sources\, nominating teacher required. AI assisted essays are disqualified. Status: Not started.
+END:VEVENT
+END:VCALENDAR
