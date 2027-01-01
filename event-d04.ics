@@ -4,9 +4,9 @@ PRODID:-//Kingston '27//Event//EN
 X-WR-CALNAME:Kingston '27
 BEGIN:VEVENT
 UID:d04@kingston-college-board
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:Culinary Institute of America application deadline
-DESCRIPTION:Application deadline\, Dec 31\, 2026. Status: Deadline ahead. No filing status in the record.
+DESCRIPTION:Time: Extended to midnight tonight. Application deadline extended to midnight Jan 1\, 2027\, per CIA's Jan 1\, 2027 email. Fee waived with code SENIORS27\, automatic scholarship consideration\, possible $1\,000 Early Application Grant. Status: Deadline extended by the school in its Jan 1\, 2027 email. No filing status in the record.
 END:VEVENT
 END:VCALENDAR
