@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston '27//Event//EN
+X-WR-CALNAME:Kingston '27
+BEGIN:VEVENT
+UID:d57@kingston-college-board
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:APIA Scholarship deadline
+DESCRIPTION:Time: 11:59 PM Eastern. $2\,500 to $20\,000. Deadline Jan 15\, 2027 at 11:59 PM Eastern. Open to students of all backgrounds per the sponsor\; gates are high financial need and citizenship status\, both unconfirmed in the record. Status: Not started.
+END:VEVENT
+END:VCALENDAR
