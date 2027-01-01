@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kingston '27//Event//EN
+X-WR-CALNAME:Kingston '27
+BEGIN:VEVENT
+UID:d58@kingston-college-board
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Create-A-Greeting-Card Scholarship deadline
+DESCRIPTION:Time: 11:59:59 PM Eastern. One $10\,000 prize. Deadline Mar 8\, 2027 at 11:59:59 PM Eastern. One original piece of art or a photograph for a greeting card front. AI generated art is prohibited. Fits his National Art Honor Society membership. Status: Not started.
+END:VEVENT
+END:VCALENDAR
